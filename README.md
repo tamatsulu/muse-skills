@@ -27,6 +27,7 @@
 | verify_service_cost_comparisons | サービスやルートの費用比較は、全構成要素を出し切ってから合計し、監査できる形で示す |
 | reply-in-voice-like-chat | 音声会話でもチャットと同じ返答をする（先に記録を確認し、事実から話す） |
 | publish-skills-to-github | 自分で作ったスキルをGitHubに公開する手順（汎用化、リポジトリ作成、スポンサーボタン） |
+| apply_ten_practices_to_all_work | 動画で学んだ10の実践（証拠つき完了報告、仕組みで再発防止など）を全ての仕事の土台として常時当てる |
 
 ## 備考
 
